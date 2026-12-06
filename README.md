@@ -35,4 +35,10 @@ An optional <cp>Ko-Fi membership</c> is <cg>available</c> for <co>AUD$5.50</c> p
 
 <cr>Use this backup mod as an alternative option, not as the main backup solution for your account!</c>
 
+---
+
+### Credits
+
+- <cg>**Mod Logo Design:**</c> by [Darkore](user:3595559)
+
 ![King Clawthorne](arcticwoof.currency-reward-api/king.png)

@@ -3,6 +3,7 @@
 - Bump to Geode v6.1.0
 - Re-enabled macOS and iOS support (by [SorkoPiko](https://github.com/SorkoPiko))
 - Replaced `UploadActionPopup` with `geode::ProcessPopup`
+- Updated Mod Logo (By [Darkore](user:3595559))
 
 # v1.1.6
 
